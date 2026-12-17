@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#45152f">
+<title>For My Imama ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#160b20,#45152f,#761d43);
+  color:white;
+  font-family:'Hind Siliguri',sans-serif;
+  overflow-x:hidden;
+}
+.hearts span{
+  position:fixed;
+  bottom:-30px;
+  animation:float 9s linear infinite;
+  opacity:.5;
+  pointer-events:none;
+}
+@keyframes float{
+  to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+.container{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:25px 15px;
+  text-align:center;
+}
+.intro{max-width:650px;width:100%}
+h1{
+  font-family:'Playfair Display',serif;
+  font-size:35px;
+  color:#ffb6d0;
+  margin-bottom:12px;
+}
+.subtitle{color:#f6cbdc;font-size:17px}
+.envelope{
+  margin:45px auto 25px;
+  width:210px;
+  height:140px;
+  background:#ff8db4;
+  position:relative;
+  cursor:pointer;
+  border-radius:8px;
+  box-shadow:0 12px 35px #0006;
+  animation:pulse 2s infinite;
+}
+.envelope:before{
+  content:"";
+  position:absolute;
+  top:0;left:0;
+  border-left:105px solid transparent;
+  border-right:105px solid transparent;
+  border-top:85px solid #ffc0d5;
+  z-index:2;
+}
+.envelope:after{
+  content:"❤️";
+  position:absolute;
+  top:55px;left:85px;
+  font-size:38px;
+  z-index:3;
+}
+@keyframes pulse{50%{transform:scale(1.05)}}
+.tap{color:#ffd5e5;font-size:16px}
+#letter{
+  display:none;
+  width:100%;
+  max-width:650px;
+  background:#fff7f8;
+  color:#4b2638;
+  border-radius:18px;
+  padding:28px 23px;
+  text-align:left;
+  box-shadow:0 15px 50px #0007;
+  animation:openLetter 1s ease;
+  line-height:1.95;
+}
+@keyframes openLetter{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+#letter h2{
+  text-align:center;
+  color:#c02f69;
+  font-size:25px;
+  margin-bottom:20px;
+}
+#letter p{margin-bottom:17px}
+.signature{
+  text-align:center;
+  color:#bd3169;
+  font-weight:bold;
+  font-size:19px;
+  margin-top:25px;
+}
+.footer{
+  text-align:center;
+  margin-top:22px;
+  color:#c02f69;
+  font-size:21px;
+}
+button{
+  border:none;
+  border-radius:30px;
+  background:#ff85ac;
+  color:#fff;
+  padding:12px 25px;
+  font-size:16px;
+  font-family:inherit;
+  cursor:pointer;
+  margin:18px 5px;
+}
+button:hover{background:#e64e85}
+#surprise{
+  color:#c02f69;
+  font-weight:bold;
+  margin-top:12px;
+  line-height:1.9;
+}
+@media(max-width:480px){
+  h1{font-size:29px}
+  #letter{padding:23px 18px}
+}
+</style>
+</head>
+
+<body>
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+  <div class="intro">
+    <div id="opening">
+      <h1>For My Imama ❤️</h1>
+      <p class="subtitle">A little letter for someone special...</p>
+      <div class="envelope" role="button" tabindex="0"
+           aria-label="Open the letter" onclick="openLetter()"
+           onkeydown="if(event.key==='Enter'||event.key===' '){openLetter()}"></div>
+      <p class="tap">💌 Tap the letter to open</p>
+      <p class="subtitle" style="margin-top:15px">
+        5 Months of Our Beautiful Story 🥹
+      </p>
+    </div>
+
+    <div id="letter">
+      <h2>Dear Imama, My Future Wife ❤️</h2>
+
+      <p>
+      দেখতে দেখতে আমাদের গল্পের পাঁচটা মাস হয়ে গেল!
+      ভাবতে অবাক লাগে, একটা TikTok-এর কমেন্ট থেকে শুরু হওয়া
+      পরিচয়টা আজ এতটা আপন হয়ে যাবে, কখনো ভাবিনি।
+      একটা ছোট্ট কমেন্ট, সেখান থেকে কথা বলা, তারপর বেস্ট
+      ফ্রেন্ড হয়ে ওঠা, আর একসময় আমাদের এই ভালোবাসার গল্পের শুরু।
+      </p>
+
+      <p>
+      এই পাঁচ মাসে আমাদের কত কিছুই না হয়েছে, তাই না?
+      কত হাসি, কত আনন্দ, কত অভিমান, কত ঝগড়া!
+      কখনো ছোট্ট বিষয় নিয়ে, কখনো হয়তো কোনো কারণ ছাড়াই।
+      কিন্তু দিনশেষে একটা ব্যাপার বুঝেছি, আমরা কেউই
+      আসলে কাউকে ছাড়া থাকতে পারি না।
+      </p>
+
+      <p>
+      জানো Raimar Ammu, আমাদের এখনো একবারও সামনাসামনি
+      দেখা হয়নি। অথচ মানুষটার জন্য কত অপেক্ষা!
+      কতবার যে মনে হয়, ইশ! যদি একবার সামনে থেকে তোমার
+      সঙ্গে কথা বলতে পারতাম, তোমার পাশে বসে সময় কাটাতে পারতাম!
+      </p>
+
+      <p>
+      আমি প্রায়ই অপেক্ষা করি, কখন তুমি অনলাইনে আসবে,
+      কখন একটা মেসেজ দেবে। কখনো মন খারাপ করে থাকি,
+      কিছুই ভালো লাগে না, অথচ তোমার একটা মেসেজ আসলেই
+      কেমন যেন সবকিছু বদলে যায়। মুহূর্তেই মনটা ভালো হয়ে যায়।
+      </p>
+
+      <p>
+      আমাদের ঝগড়াগুলো হয়তো একদিনে শেষ হয়ে যাবে না।
+      আমাদের মধ্যে অভিমানও হবে, ভুল বোঝাবুঝিও হবে।
+      কিন্তু আমি চাই, আমরা যেন কখনো রাগের মুহূর্তে
+      একে অপরকে হারিয়ে ফেলার মতো কোনো সিদ্ধান্ত না নিই।
+      ঝগড়া হলে কথা বলে ঠিক করব, মন খারাপ হলে একে অপরকে বুঝব।
+      </p>
+
+      <p>
+      আমি জানি না ভবিষ্যতে আমাদের জন্য কী অপেক্ষা করছে।
+      শুধু এটুকু জানি, আমি চাই তুমি আমার জীবনের গল্পে
+      এভাবেই থেকে যাও। একদিন যেন এই দূরত্বটাও শেষ হয়,
+      আমাদের দেখা হয়, আর এতদিনের অপেক্ষাগুলো সত্যি হয়ে ওঠে।
+      </p>
+
+      <p>
+      আর হ্যাঁ, আমার Raimar Ammu, নিজের যত্ন নিও।
+      মন খারাপ হলে আমাকে বলবে, কোনো কিছু কষ্ট দিলে
+      সেটাও বলবে। তোমার Raimar Abbu সবসময় তোমার
+      কথা শুনতে চায়। ❤️
+      </p>
+
+      <p style="text-align:center;color:#c02f69;font-weight:bold">
+      শুভ ৫ মাস, আমার Raimar Ammu! 🥹❤️
+      </p>
+
+      <p>
+      ধন্যবাদ আমার জীবনে আসার জন্য, একটা কমেন্ট থেকে
+      এত সুন্দর একটা গল্প তৈরি করার জন্য।
+      জানি না আমাদের গল্পের শেষটা কোথায়, তবে মন থেকে চাই,
+      আমাদের গল্পটা যেন কখনো শেষ না হয়।
+      </p>
+
+      <div class="signature">
+        ভালোবাসি তোমাকে ❤️<br>
+        Forever Yours...
+        <br><br>
+        — Your Raihan
+      </div>
+
+      <div class="footer">♡ IMAMA & RAIHAN ♡</div>
+
+      <center>
+        <button onclick="showSurprise()">One More Thing 💗</button>
+        <p id="surprise" style="display:none">
+          I love you jannnnnn ❤️<br>
+          I really miss you jannn 🥺<br>
+          Ummmmmmmmmmmmmmmmaaaaaaaaaaahhhhhhhhhhhhhhhhhhhh<br>
+          jannn, Raimar Ammu... 💋❤️
+        </p>
+      </center>
+    </div>
+  </div>
+</div>
+
+<!-- Optional background music: upload a file named music.mp3 beside index.html -->
+<audio id="music" loop preload="none">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function openLetter(){
+  document.getElementById("opening").style.display="none";
+  document.getElementById("letter").style.display="block";
+  const music=document.getElementById("music");
+  music.play().catch(()=>{});
+}
+
+function showSurprise(){
+  document.getElementById("surprise").style.display="block";
+}
+
+const heartBox=document.getElementById("hearts");
+for(let i=0;i<25;i++){
+  const heart=document.createElement("span");
+  heart.innerHTML=["❤️","💕","💗","💖","💓"][i%5];
+  heart.style.left=Math.random()*100+"%";
+  heart.style.animationDuration=(5+Math.random()*8)+"s";
+  heart.style.animationDelay=Math.random()*8+"s";
+  heart.style.fontSize=(12+Math.random()*20)+"px";
+  heartBox.appendChild(heart);
+}
+</script>
+</body>
+</html>
